@@ -1,0 +1,13 @@
+{
+  "name": "nursing-contracts-sus-covid",
+  "private": true,
+  "type": "module",
+  "description": "Replication code and aggregated data for an interrupted time series of nursing contracts in Brazil's SUS, 2018 to 2026",
+  "dependencies": {
+    "hyparquet": "1.35.1",
+    "hyparquet-compressors": "1.1.5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

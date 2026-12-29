@@ -1,4 +1,4 @@
-// Agrega o PF de enfermagem (só leitura, no Drive) por estabelecimento e natureza jurídica, só vínculos SUS.
+// Agrega o PF de enfermagem (só leitura) por estabelecimento e natureza jurídica, só vínculos SUS.
 // Serve para a sensibilidade com a natureza jurídica fixada no primeiro mês do estabelecimento.
 // Saída, um CSV por competência em saidas/agregado_natjur/AAAAMM.csv (cnes, nat_jur, grupo, vinculos). Nenhum microdado é gravado.
 // Uso: node agrega-pf-natjur.mjs [AAAAMM_inicial] [AAAAMM_final]
